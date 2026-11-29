@@ -18,7 +18,8 @@
 
 
 ### Установка и проверка контроллера
-<img width="1961" height="1105" alt="image" src="https://github.com/user-attachments/assets/4aaaf103-fe5e-41e7-87a2-c00a3bf5abf3" />
+<img width="2044" height="1147" alt="image" src="https://github.com/user-attachments/assets/dbae1569-04f6-486d-ad20-db52600cec26" />
+
 
 ### Сбор образа, его проверка и загрузка в kind
 <img width="1956" height="1106" alt="image" src="https://github.com/user-attachments/assets/9a018313-41ae-4494-a8d9-00efaea6a52c" />
