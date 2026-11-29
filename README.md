@@ -12,6 +12,27 @@
 4. `kubectl apply -f k8s/`
 5. Проверить: `curl http://localhost/` и `curl http://localhost/api/hello`
 
-Ниже предоставлены скриншоты с этапами выполнения задания
 
-Создание кластера и его проверка
+### Создание и проверка кластера
+<img width="1566" height="1049" alt="image" src="https://github.com/user-attachments/assets/1bea3479-bd4a-4d30-8146-056af4390afe" />
+
+
+### Установка и проверка контроллера
+<img width="1961" height="1105" alt="image" src="https://github.com/user-attachments/assets/4aaaf103-fe5e-41e7-87a2-c00a3bf5abf3" />
+
+### Сбор образа, его проверка и загрузка в kind
+<img width="1956" height="1106" alt="image" src="https://github.com/user-attachments/assets/9a018313-41ae-4494-a8d9-00efaea6a52c" />
+
+
+### Деплой
+<img width="1946" height="888" alt="image" src="https://github.com/user-attachments/assets/4de9d647-e322-4fdd-96e4-4bf674fc6f7a" />
+
+
+### Страница в браузере
+<img width="1957" height="1051" alt="image" src="https://github.com/user-attachments/assets/36203588-5fb0-413e-959d-2602af1b31d7" />
+
+
+### Проверка "ингресс"
+<img width="2047" height="1151" alt="image" src="https://github.com/user-attachments/assets/b6b6858d-cd87-4d57-8a86-81d8cfe013ab" />
+
+
